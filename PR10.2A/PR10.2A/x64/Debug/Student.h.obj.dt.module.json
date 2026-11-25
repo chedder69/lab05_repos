@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "PR10.2A\\x64\\Debug\\Student.obj",
+            "outputs": [
+                "PR10.2A\\x64\\Debug\\Student.h.obj.dt.module.json",
+                "PR10.2A\\x64\\Debug\\Student.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
