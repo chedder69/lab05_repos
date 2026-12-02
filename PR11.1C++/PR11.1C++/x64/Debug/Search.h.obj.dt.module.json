@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "PR11.1C++\\x64\\Debug\\Search.obj",
+            "outputs": [
+                "PR11.1C++\\x64\\Debug\\Search.h.obj.dt.module.json",
+                "PR11.1C++\\x64\\Debug\\Search.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

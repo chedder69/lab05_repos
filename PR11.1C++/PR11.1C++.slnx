@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../UnitTest31/UnitTest31.vcxproj" />
+  <Project Path="PR11.1C++.vcxproj" Id="506890eb-bcbf-4ab3-a3a9-89b2bf52b604" />
+</Solution>
