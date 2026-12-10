@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "PR12.1C\\x64\\Debug\\PR12.1C.obj",
+            "outputs": [
+                "PR12.1C\\x64\\Debug\\PR12.1C.cpp.obj.dt.module.json",
+                "PR12.1C\\x64\\Debug\\PR12.1C.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
